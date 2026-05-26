@@ -1,0 +1,25 @@
+def game():
+    option=["chor","raja","shipahi"]
+    computer=random.choice(option)
+
+    user=input("Enter chor / raja / shipahi:").lower()
+
+    if user==computer:
+        print("Draw")
+    elif (user == "raja" and computer == "chor") or \
+         (user == "shipahi" and computer == "chor") or \
+         (user == "raja" and computer == "shipahi"):
+             print("YOU WIN!")
+    else:
+        print("COMPUTER WIN!")
+    print("computer choose:",computer)
+
+    again="Yes"
+    while again=="yes" or "y":
+        game()
+    
+        again = input("Play again? (yes/no): ")
+        if again != "yes":
+            break
+
+      
